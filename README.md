@@ -1,13 +1,9 @@
 # LAPD Crime Statistics Dashboard
 
-![Excel](https://upload.wikimedia.org/wikipedia/commons/7/73/Microsoft_Excel_2013_logo.svg) 
-![Power Query](https://upload.wikimedia.org/wikipedia/commons/6/63/Microsoft_Power_Query_Logo.png) 
-![CSV](https://upload.wikimedia.org/wikipedia/commons/8/80/CSV_icon.svg)
-
 ## Project Overview
 This project presents an interactive LAPD Crime Statistics Dashboard analyzing crime data from 2020 to the present. The goal was to extract meaningful insights from complex datasets, enabling decision-makers to monitor crime trends, identify vulnerable groups, and strategize interventions effectively.
 
-### Screenshots
+## crime_automated_dashboard
 ![Dashboard Screenshot](crime_automated_dashboard.png)
 
 ## What I Did
